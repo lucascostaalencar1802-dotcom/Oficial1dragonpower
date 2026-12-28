@@ -1,0 +1,11 @@
+# Oficial1DragonPower
+
+effect:
+  enabled: true
+  type: STRENGTH
+  amplifier: 1
+  duration: 60
+
+requirements:
+  item: DRAGON_EGG
+  inventory-only: true
