@@ -1,0 +1,6 @@
+name: Oficial1DragonPower
+version: 1.0.0
+main: br.oficial1.dragonpower.Oficial1DragonPower
+api-version: '1.21'
+author: Oficial1
+description: Concede Força II enquanto o Ovo de Dragão estiver no inventário.
